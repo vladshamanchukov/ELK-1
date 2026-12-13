@@ -1,0 +1,15 @@
+metricbeat.modules:
+- module: system
+  metricsets:
+    - cpu
+    - memory
+    - diskio
+    - filesystem
+  enabled: true
+  period: 10s
+
+output.elasticsearch:
+  hosts: ["https://localhost:9200"]
+  username: "elastic"
+  password: "Password123!"
+  ssl.verification_mode: "none"

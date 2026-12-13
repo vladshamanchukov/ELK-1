@@ -1,0 +1,12 @@
+filebeat.inputs:
+- type: filestream
+  id: my-test-logs
+  paths:
+    - /var/log/syslog
+    - /var/log/nginx/access.log
+
+output.elasticsearch:
+  hosts: ["https://localhost:9200"]
+  username: "elastic"
+  password: "Password123!"
+  ssl.verification_mode: "none"
