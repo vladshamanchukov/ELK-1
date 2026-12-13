@@ -1,0 +1,10 @@
+1. Установлен стек Elasticsearch, Kibana (версия 8.19.15) на Ubuntu 22.04.
+2. Настроен Filebeat для сбора логов Nginx, PHP-FPM и MySQL.
+3. Настроен Metricbeat для сбора системных метрик (CPU, RAM, Disk).
+4. Настроена отправка данных в Elasticsearch по HTTPS (с отключенной проверкой сертификата для тестов).
+5. Созданы Data Views в Kibana (`.ds-filebeat-*` и `.ds-metricbeat-*`).
+6. Данные успешно отображаются в Kibana (проверено в разделе Discover).
+
+
+- `filebeat.yml` — конфигурация для сбора логов.
+- `metricbeat.yml` — конфигурация для сбора метрик.
